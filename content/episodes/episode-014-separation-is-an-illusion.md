@@ -5,7 +5,7 @@ slug: episode-014-separation-is-an-illusion
 substackURL: https://rewiredshow.substack.com/p/episode-014-separation-is-an-illusion
 youtubeId: 0LpIFvavl2c
 youtubeURL: https://youtu.be/0LpIFvavl2c
-appleURL: null
+appleURL: https://podcasts.apple.com/us/podcast/episode-14-separation-is-an-illusion-ceremonial/id1896945601?i=1000803471351&uo=4
 spotifyURL: https://open.spotify.com/episode/06koPNXroKon8YF4rZiYyg
 episodeNumber: 14
 episodeType: full
